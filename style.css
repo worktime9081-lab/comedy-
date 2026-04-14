@@ -330,6 +330,39 @@ body {
         transform: scale(1.2);
     }
 }
+.circle__text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff1a4d;
+    
+    background: rgba(0,0,0,0.3);
+    padding: 10px 20px;
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 0 20px rgba(255, 26, 77, 0.7);
+
+    z-index: 10;
+    
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #ff4d6d;
+    }
+    to {
+        box-shadow: 0 0 30px #ff1a4d;
+    }
+}
+    
+
 .right .balloon_one{
     position: absolute;
     top: -70px;
